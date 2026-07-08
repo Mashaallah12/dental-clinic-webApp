@@ -1,0 +1,367 @@
+/* ==========================================
+            HERO SECTION
+========================================== */
+
+.hero-section{
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+
+    padding:90px 8%;
+
+    background:
+    radial-gradient(circle at top left,#dbeafe 0%,transparent 35%),
+    radial-gradient(circle at bottom right,#bae6fd 0%,transparent 30%),
+    linear-gradient(135deg,#f8fbff,#ffffff);
+
+    overflow:hidden;
+}
+
+/* ===============================
+        LEFT CONTENT
+================================ */
+
+.hero-content{
+
+    flex:1;
+    max-width:620px;
+}
+
+.hero-content h1{
+
+    font-size:58px;
+    line-height:1.15;
+    font-weight:700;
+
+    color:#0F172A;
+
+    margin-bottom:18px;
+}
+
+.hero-content h2{
+
+    font-size:28px;
+
+    color:#0EA5E9;
+
+    margin-bottom:20px;
+
+    font-weight:600;
+}
+
+.hero-content p{
+
+    color:#64748B;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+    margin-bottom:30px;
+}
+
+/* ===============================
+        FEATURES
+================================ */
+
+.hero-list{
+
+    list-style:none;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-bottom:35px;
+}
+
+.hero-list li{
+
+    background:#fff;
+
+    padding:16px 18px;
+
+    border-radius:14px;
+
+    color:#334155;
+
+    font-weight:500;
+
+    box-shadow:
+
+    0 8px 25px rgba(0,0,0,.05);
+
+    transition:.35s;
+}
+
+.hero-list li:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+    0 18px 35px rgba(14,165,233,.18);
+}
+
+/* ===============================
+        BUTTONS
+================================ */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+}
+
+.book-btn{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:15px 32px;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#0EA5E9,#0284C7);
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    box-shadow:
+    0 15px 30px rgba(14,165,233,.25);
+}
+
+.book-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 22px 40px rgba(14,165,233,.35);
+}
+
+.call-btn{
+
+    border:2px solid #0EA5E9;
+
+    background:#fff;
+
+    color:#0284C7;
+
+    cursor:pointer;
+
+    padding:15px 30px;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.35s;
+}
+
+.call-btn:hover{
+
+    background:#0EA5E9;
+
+    color:#fff;
+
+    transform:translateY(-4px);
+}
+
+/* ===============================
+            IMAGE
+================================ */
+
+.hero-image{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.hero-image img{
+
+    width:100%;
+
+    max-width:650px;
+
+    border-radius:28px;
+
+    box-shadow:
+
+    0 30px 60px rgba(2,132,199,.18);
+
+    transition:.45s;
+}
+
+.hero-image img:hover{
+
+    transform:scale(1.03);
+}
+
+/* ===============================
+        LARGE TABLET
+================================ */
+
+@media(max-width:992px){
+
+.hero-section{
+
+flex-direction:column-reverse;
+
+text-align:center;
+
+padding:80px 6%;
+
+}
+
+.hero-content{
+
+max-width:100%;
+
+}
+
+.hero-content h1{
+
+font-size:46px;
+
+}
+
+.hero-content h2{
+
+font-size:24px;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+.hero-list{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero-image img{
+
+max-width:550px;
+
+}
+
+}
+
+/* ===============================
+            MOBILE
+================================ */
+
+@media(max-width:768px){
+
+.hero-section{
+
+padding:70px 20px;
+
+gap:45px;
+
+}
+
+.hero-content h1{
+
+font-size:36px;
+
+}
+
+.hero-content h2{
+
+font-size:22px;
+
+}
+
+.hero-content p{
+
+font-size:15px;
+
+}
+
+.hero-list{
+
+grid-template-columns:1fr;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+.book-btn,
+.call-btn{
+
+width:100%;
+
+}
+
+.hero-image img{
+
+max-width:100%;
+
+}
+
+}
+
+/* ===============================
+        SMALL MOBILE
+================================ */
+
+@media(max-width:480px){
+
+.hero-content h1{
+
+font-size:31px;
+
+}
+
+.hero-content h2{
+
+font-size:20px;
+
+}
+
+.hero-content p{
+
+font-size:14px;
+
+}
+
+.hero-list li{
+
+padding:15px;
+
+font-size:14px;
+
+}
+
+}
