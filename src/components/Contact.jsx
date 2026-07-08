@@ -5,7 +5,7 @@ function Contact() {
     <section className="contact-section">
       {" "}
       <h1>Contact Us</h1>
-      ```
+     
       <div className="contact-container">
         <div className="contact-info">
           <div className="contact-card">
